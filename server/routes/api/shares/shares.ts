@@ -334,6 +334,8 @@ router.post(
       allowSubscriptions,
       showLastUpdated,
       showTOC,
+      title,
+      logoUrl,
     } = ctx.input.body;
 
     const { user } = ctx.state.auth;
@@ -372,6 +374,14 @@ router.post(
     }
     if (showTOC !== undefined) {
       share.showTOC = showTOC;
+    }
+
+    if (!isUndefined(title)) {
+      share.title = title ?? null;
+    }
+
+    if (!isUndefined(logoUrl)) {
+      share.logoUrl = logoUrl ?? null;
     }
 
     await share.saveWithCtx(ctx);
