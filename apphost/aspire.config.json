@@ -1,0 +1,24 @@
+{
+  "appHost": {
+    "path": "apphost.ts",
+    "language": "typescript/nodejs"
+  },
+  "sdk": {
+    "version": "13.3.0-preview.1.26221.2"
+  },
+  "channel": "daily",
+  "profiles": {
+    "https": {
+      "applicationUrl": "https://localhost:48544;http://localhost:42755",
+      "environmentVariables": {
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "https://localhost:21538",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "https://localhost:49533"
+      }
+    }
+  },
+  "packages": {
+    "Aspire.Hosting.PostgreSQL": "13.3.0-preview.1.26221.24",
+    "Aspire.Hosting.Redis": "13.3.0-preview.1.26221.24",
+    "Aspire.Hosting.JavaScript": "13.3.0-preview.1.26221.24"
+  }
+}
